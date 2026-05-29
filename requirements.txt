@@ -1,0 +1,10 @@
+
+
+scikit-learn
+ os
+ base64
+ streamlit 
+ pickle
+ pandas
+ numpy streamlit
+
